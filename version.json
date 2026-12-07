@@ -1,0 +1,7 @@
+{
+  "versionCode": 100013,
+  "versionName": "1.0M",
+  "url": "https://github.com/cvbnmzx3004-prog/Azur-Promilia-Toolbox/releases/latest",
+  "changelog": "1. 检查更新文案重写：已是最新/建议更新（显示最新版号）/真没网才提示失败\n2. 获取渠道补上 QQ 群，三种方式都写清楚",
+  "force": false
+}
