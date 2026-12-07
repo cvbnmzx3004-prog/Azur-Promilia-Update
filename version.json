@@ -1,6 +1,6 @@
 {
-  "versionCode": 100014,
-  "versionName": "1.0N",
+  "versionCode": 110000,
+  "versionName": "1.1",
   "url": "https://pan.quark.cn/s/70768e064461",
-  "changelog": "1. 检查更新改为多源接力（gh-proxy / ghproxy.net / jsdmirror / jsdelivr / raw），任意一个通就能用\n2. 检测到新版本时显示最新版号，并提供网盘 / B站 / QQ群三种获取方式\n3. 只有全部源都失败才提示“没能获取版本信息”\n4. 日志面板可自由滚动；首页授权卡不再被横幅遮挡\
+  "changelog": "1.1 正式版\n1. 全新界面：深/浅色主题、功能卡首页、新工作台、关于页与运行日志页\n2. 移除全部版本号限制：反虚化与画质解锁均按文件结构识别，适配未来未知版本\n3. 反虚化：多挂载点探测（/storage/emulated/0、pass_through、runtime、/data/media/0），修复部分机型读不到游戏目录\n4. 环境诊断内置到体检：列目录 / 取属性 / 读字节 / 复制 / 比对 五步定位问题\n5. 深度扫描输出「枚举 / 复制 / 解析」三态结果，不再把失败当成功\n6. 日志面板可自由滚动，不再被外层页面抢手势\n7. 检查更新改为多源接力（gh-proxy / ghproxy.net / jsdmirror / jsdelivr / raw），下载统一指向作者网盘\n8. 签名固定，升级直接覆盖安装，无需卸载"
 }
