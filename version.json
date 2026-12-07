@@ -1,7 +1,6 @@
 {
-  "versionCode": 100013,
-  "versionName": "1.0M",
-  "url": "https://github.com/cvbnmzx3004-prog/Azur-Promilia-Toolbox/releases/latest",
-  "changelog": "1. 检查更新文案重写：已是最新/建议更新（显示最新版号）/真没网才提示失败\n2. 获取渠道补上 QQ 群，三种方式都写清楚",
-  "force": false
+  "versionCode": 100014,
+  "versionName": "1.0N",
+  "url": "https://pan.quark.cn/s/70768e064461",
+  "changelog": "1. 检查更新改为多源接力（gh-proxy / ghproxy.net / jsdmirror / jsdelivr / raw），任意一个通就能用\n2. 检测到新版本时显示最新版号，并提供网盘 / B站 / QQ群三种获取方式\n3. 只有全部源都失败才提示“没能获取版本信息”\n4. 日志面板可自由滚动；首页授权卡不再被横幅遮挡\
 }
